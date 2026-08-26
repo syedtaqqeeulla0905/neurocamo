@@ -1,0 +1,41 @@
+COD10K Dataset Download Instructions
+======================================
+
+The COD10K dataset is free for academic use.
+
+STEP 1: Download from Google Drive
+-----------------------------------
+Link: https://drive.google.com/file/d/1vRYAie0JcNStcSwagmCq55eirGyMimzk/view
+
+File name : COD10K-v3.zip
+File size : ~630 MB
+
+STEP 2: Extract the zip
+------------------------
+Extract to: e:\major_project\neurocamo\data\
+
+After extracting, your folder structure MUST look like this:
+
+  e:\major_project\neurocamo\data\COD10K\
+      Train\
+          Image\        <- 6,000 .jpg camouflage training images
+          GT_Object\    <- 6,000 .png binary masks
+      Test\
+          Image\        <- 4,000 .jpg camouflage test images
+          GT_Object\    <- 4,000 .png binary masks
+
+STEP 3: Verify
+--------------
+After extraction, run:
+  & "e:\major_project\neurocamo\venv\Scripts\python.exe" "e:\major_project\neurocamo\datasets\cod10k_dataset.py"
+
+You should see:
+  [Train] Loaded 6000 images
+  [Test]  Loaded 4000 images
+  ✅ DataLoader working correctly!
+
+NOTES:
+------
+- If the folder is named differently after extraction (e.g. "COD10K-v3"),
+  rename it to "COD10K" inside the data\ folder.
+- Do NOT change the internal folder structure (Train/Image, Train/GT_Object etc.)
